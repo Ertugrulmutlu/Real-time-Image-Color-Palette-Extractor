@@ -175,6 +175,6 @@ The palette is a statistical summary: resizing, sampling, illumination, compress
 - [WCAG contrast (minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
 - Related project: [Face Landmark Tracker](https://github.com/Ertugrulmutlu/-Face-Landmark-Tracker)
 
-Created by [Ertuğrul Mutlu](https://github.com/Ertugrulmutlu) · [LinkedIn](https://www.linkedin.com/in/ertugrulmutlu/)
+Created by [Ertuğrul Mutlu](https://github.com/Ertugrulmutlu) · [LinkedIn]([https://www.linkedin.com/in/ertugrulmutlu/](https://www.linkedin.com/in/ertugrul-mutlu/))
 
 No standalone license is currently included; confirm permission before redistribution.
